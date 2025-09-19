@@ -1,0 +1,68 @@
+setups:
+  # Setup 1: YOLOv5_50
+  - name: "yolov5_50"
+    model_path: "./trained_models/yolov5_50.pt" 
+    original_df_path: "./output/data/phase1_step1_analysis_yolov5_50_modified_merged.csv"
+    cropped_df_path: "./output/data/step1_to_cropped_yolov5_50_20250905_212543_cropped_speed_score.csv"
+    cropped_window_csv_path: "./output/cropped/phase1_step1_analysis_yolov5_50_cropped_window_xy.csv"
+    original_video_path: "./input_video/08fd33_4.mp4"
+    # Wrong lists from manual analysis
+    original_wrong_list: [6,40,41,57,409,483,556,557,595,640,648,649,730,736,737,738]
+    cropped_wrong_list: [25,26,137,138,172,173,174,175,176,177,178,179,180,181,182,183,184,215,216,217,220,221,222,223,225,226,228,229,230,231,232,233,239,240,241,307,366,472,473,476,477,509,510,513,514,516,519,520,529,533,535,538,539,541,542,543,546,550,552,555,556,559,560,562,566,567,596,597,602,605,606,607,610,612,613,633,634,639,640,643,654,658,665,666,681,721,739,740,741,742]
+    # Optional: Path to standard merged CSV for comparison
+    # standard_merged_path: "./output/merged/yolov8n_standard_merged_detection_result.csv"
+
+  # Setup 2: YOLOv5_100
+  - name: "yolov5_100"
+    model_path: "./trained_models/yolov5_100.pt"
+    original_df_path: "./output/data/phase1_step1_analysis_yolov5_100_modified_merged.csv"
+    cropped_df_path: "./output/data/step1_to_cropped_yolov5_100_20250905_212627_cropped_speed_score.csv"
+    cropped_window_csv_path: "./output/cropped/phase1_step1_analysis_yolov5_100_cropped_window_xy.csv"
+    original_video_path: "./input_video/08fd33_4.mp4"
+    # Different wrong lists for this model
+    original_wrong_list: [26,27,28,29,30,31,32,34,35,36,37,38,39,40,489,518,569,595,596,648,649,737]
+    cropped_wrong_list: [138,139,148,155,176,177,178,179,180,181,182,183,184,185,186,187,189,190,192,193,194,199,200,201,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,311,430,473,513,517,519,528,530,533,538,539,540,543,550,552,554,556,557,558,560,562,564,565,566,594,596,605,617,618,644,648,656,659,664,666,667,676,681,747]
+
+  # Setup 3: YOLOv8_50
+  - name: "yolov8_50"
+    model_path: "./trained_models/yolov8_50.pt"
+    original_df_path: "./output/data/phase1_step1_analysis_yolov8_50_modified_merged.csv"
+    cropped_df_path: "./output/data/step1_to_cropped_yolov8_50_20250905_212715_cropped_speed_score.csv"
+    cropped_window_csv_path: "./output/cropped/phase1_step1_analysis_yolov8_50_cropped_window_xy.csv"
+    original_video_path: "./input_video/08fd33_4.mp4"
+    # Different wrong lists for this model
+    original_wrong_list: [41,595,736,737,738]
+    cropped_wrong_list: [28,29,38,117,139,148,172,173,174,175,177,178,179,183,184,185,186,187,218,219,221,222,223,224,225,226,227,228,229,230,232,233,234,240,241,242,243,244,245,246,311,326,473,474,475,479,513,516,543,547,549,550,556,558,559,560,562,613,616,617,641,643,644,648,655,656,658,659,721,723,724,727,729,730,740,743,745,746,747,748]
+
+  # Setup 4: YOLOv8_100
+  - name: "yolov8_100"
+    model_path: "./trained_models/yolov8_100.pt"
+    original_df_path: "./output/data/phase1_step1_analysis_yolov8_100_modified_merged.csv"
+    cropped_df_path: "./output/data/step1_to_cropped_yolov8_100_20250905_212801_cropped_speed_score.csv"
+    cropped_window_csv_path: "./output/cropped/phase1_step1_analysis_yolov8_100_cropped_window_xy.csv"
+    original_video_path: "./input_video/08fd33_4.mp4"
+    # Different wrong lists for this model
+    original_wrong_list: [103,509,514,531,554,591,595,596,597,621,622,623,649,650,694,712,723,730,736,737,738]
+    cropped_wrong_list: [106,137,138,139,145,148,150,171,172,173,174,175,176,177,178,179,185,186,187,188,189,190,191,193,199,200,201,202,203,207,208,209,210,211,212,213,220,221,222,225,226,227,239,240,241,307,311,329,366,473,474,475,496,549,554,556,557,558,559,561,562,566,591,594,648,658,660,678,681,692,699,715,719]
+
+  # Setup 5: YOLOv10_50
+  - name: "yolov10_50"
+    model_path: "./trained_models/yolov10_50.pt"
+    original_df_path: "./output/data/phase1_step1_analysis_yolov10_50_modified_merged.csv"
+    cropped_df_path: "./output/data/step1_to_cropped_yolov10_50_20250905_212846_cropped_speed_score.csv"
+    cropped_window_csv_path: "./output/cropped/phase1_step1_analysis_yolov10_50_cropped_window_xy.csv"
+    original_video_path: "./input_video/08fd33_4.mp4"
+    # Different wrong lists for this model
+    original_wrong_list: [96,444,531,568,569,620,621,622,623,624,649,650,651,652,711,712,716,717,718,730,737]
+    cropped_wrong_list: [102,412,542,543,547,556,566,567,591,691,694,719,721]
+
+  # Setup 6: YOLOv10_100
+  - name: "yolov10_100"
+    model_path: "./trained_models/yolov10_100.pt"
+    original_df_path: "./output/data/phase1_step1_analysis_yolov10_100_modified_merged.csv"
+    cropped_df_path: "./output/data/step1_to_cropped_yolov10_100_20250905_212926_cropped_speed_score.csv"
+    cropped_window_csv_path: "./output/cropped/phase1_step1_analysis_yolov10_100_cropped_window_xy.csv"
+    original_video_path: "./input_video/08fd33_4.mp4"
+    # Different wrong lists for this model
+    original_wrong_list: [26,27,31,40,41,64,139,376,468,475,495,518,553,554,555,649,650,749]
+    cropped_wrong_list: [195,196,197,216,223,227,230,233,237,238,239,240,488,527,533,539,547,553,556,559,566,567,591,594,596,618,619,637,638,639,642,654,655,656,661]
